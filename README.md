@@ -317,6 +317,26 @@ O README do projeto confirma a pasta `postman/` e o relatório `ENTREGA.md`. A p
 
 </details>
 
+<details>
+<summary><strong>Aula 06 — Gestão de Projetos Front-end</strong></summary>
+
+### Atividade prática — Gestão do Projeto Integrador Interdisciplinar (PII)
+
+**Previsto na documentação local:**
+
+- Definir o processo de gestão de tarefas da equipe com práticas ágeis.
+- Criar backlog priorizado, decompor User Stories e tarefas, estimar esforço e planejar a Sprint.
+- Organizar quadro Kanban, convenções de branches e Definition of Done (DoD).
+- Documentar o processo em Markdown e acompanhar a execução pelo board.
+
+**Ferramentas e práticas estudadas:** Scrum, Kanban, Git e Markdown.
+
+Os links dos entregáveis e do board não foram disponibilizados. Os documentos locais descrevem a proposta, sem evidência suficiente para declarar sua conclusão.
+
+[Orientações da aula](./Aula-06/README.md) · [Registro local de atividades](./Aula-06/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
