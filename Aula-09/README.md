@@ -54,6 +54,15 @@ A atividade prática consiste no desenvolvimento e publicação de uma aplicaç�
 4. Estruturação da navegação entre múltiplas páginas e rotas parametrizadas com `react-router-dom` (`BrowserRouter`, `Routes`, `Route`, `Link`, `useParams`);
 5. Publicação em repositório público no GitHub com documentação em `README.md` contendo a visão geral do projeto, funcionalidades construídas e conceitos de React aplicados.
 
+### Repositório da atividade
+
+#### Atividade 01 — ReadVerse
+
+Aplicação em React, JavaScript e Vite para gerenciar livros físicos e digitais e acompanhar leituras. O projeto utiliza React Router e documenta consulta de livros por ISBN e armazenamento no navegador.
+
+- Repositório: [ReadVerse](https://github.com/Ry4nBR/readverse).
+- Deploy na Vercel: [ReadVerse](https://readverse-blue.vercel.app/).
+
 ### Repositórios e materiais complementares de referência
 
 - Repositório de conceitos: [https://github.com/deivisontakatu/aula-react](https://github.com/deivisontakatu/aula-react)
