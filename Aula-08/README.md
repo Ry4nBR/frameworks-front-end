@@ -50,6 +50,15 @@ A atividade prática consiste no desenvolvimento e publicação de uma aplicaç�
 5. Implementação de múltiplos cenários de renderização condicional (estados de carregamento, alternância de mensagens, controle de autenticação ou exibição de resultados);
 6. Criação de repositório público no GitHub com documentação no `README.md` detalhando visão geral, funcionalidades implementadas e os conceitos de React aplicados.
 
+### Repositório da atividade
+
+#### Atividade 01 — BL Dorama Watchlist
+
+Aplicação React para organizar doramas e produções BL, com busca, filtros e controle de assistidos. O README do projeto detalha o uso de JSX, componentes, props, listas e renderização condicional.
+
+- Repositório: [BL Dorama Watchlist](https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react).
+- Deploy na Vercel: [BL Dorama Watchlist](https://bl-dorama-watchlist-projeto-react.vercel.app/).
+
 ### Repositórios e materiais complementares de referência
 
 - Repositório de apoio JavaScript: [https://github.com/deivisontakatu/aula-javascript](https://github.com/deivisontakatu/aula-javascript)
