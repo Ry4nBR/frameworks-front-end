@@ -257,6 +257,41 @@ A documentação local inclui a comparação ao final da atividade prática, sem
 
 </details>
 
+<details>
+<summary><strong>Aula 04 — Consumindo APIs no Front-end</strong></summary>
+
+### Atividade 01 — Pesquisa de projetos com APIs
+
+**Prevista na documentação local:** analisar dez projetos do GitHub, identificar frameworks e APIs consumidas e registrar os resultados em Markdown. Link específico da entrega não disponibilizado.
+
+### Atividade 02 — Integração de data e hora
+
+**Fluxo da entrega:** Front-end na Vercel → API Express no Render → dados de data e hora apresentados na interface. **Autoria:** Ryan Amorim.
+
+#### Atividade 2.1 — Projeto Express (backend)
+
+API de consulta de data e hora. **Tecnologias:** Node.js, Express e CORS.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/api-projeto-express) [![Render](https://img.shields.io/badge/Render-4646E3?style=flat-square&logo=render&logoColor=white)](https://projeto-express-iqa3.onrender.com/)
+
+#### Atividade 2.2 — Front-end Projeto Express
+
+**Autoria:** Ryan Amorim. **Tecnologias:** HTML · CSS · JavaScript · Fetch API.
+
+Relógios de diferentes cidades sincronizados com uma API de data e hora.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/front-end-projeto-express) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://front-end-projeto-express-sorv.vercel.app/)
+
+#### Documentação integrada da entrega
+
+Relatório do backend e do front-end, com registros da implementação e publicação.
+
+[![Documentação](https://img.shields.io/badge/Documentacao-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md)
+
+[Orientações da aula](./Aula-04/README.md) · [Registro local de atividades](./Aula-04/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
