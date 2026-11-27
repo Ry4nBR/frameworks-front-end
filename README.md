@@ -173,7 +173,7 @@ Repositório do relatório técnico associado ao estudo de frameworks, também v
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-framework-front-end)
 
-[Orientações da aula](./Aula-01/README.md) · [Registro local de atividades](./Aula-01/atividades/atividades.md)
+[Orientações da aula](./Aula-01/README.md)
 
 </details>
 
@@ -196,7 +196,7 @@ Proposta: relatório em PDF com no mínimo cinco páginas sobre características
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-framework-front-end)
 
-[Orientações da aula](./Aula-02/README.md) · [Registro local de atividades](./Aula-02/atividades/atividades.md)
+[Orientações da aula](./Aula-02/README.md)
 
 </details>
 
@@ -253,7 +253,7 @@ Comparação das aplicações e das tecnologias estudadas pelo grupo: **Nicolle,
 
 A documentação local inclui a comparação ao final da atividade prática, sem numeração própria. O repositório do relatório se identifica como **Aula 03 — Atividade 1**; mantém-se sua associação à Atividade 01.
 
-[Orientações da aula](./Aula-03/README.md) · [Registro local de atividades](./Aula-03/atividades/atividades.md)
+[Orientações da aula](./Aula-03/README.md)
 
 </details>
 
@@ -288,7 +288,7 @@ Relatório do backend e do front-end, com registros da implementação e publica
 
 [![Documentação](https://img.shields.io/badge/Documentacao-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md)
 
-[Orientações da aula](./Aula-04/README.md) · [Registro local de atividades](./Aula-04/atividades/atividades.md)
+[Orientações da aula](./Aula-04/README.md)
 
 </details>
 
@@ -315,7 +315,7 @@ Para consultar a API, utilize o endpoint [`GET /api/notes`](https://sanrio-notes
 
 O README do projeto confirma a pasta `postman/` e o relatório `ENTREGA.md`. A proposta da aula exige coleção com endpoints CRUD, parâmetros, códigos de status e capturas comprobatórias; a presença desses vínculos não representa uma auditoria integral da entrega.
 
-[Orientações da aula](./Aula-05/README.md) · [Registro local de atividades](./Aula-05/atividades/atividades.md)
+[Orientações da aula](./Aula-05/README.md)
 
 </details>
 
@@ -335,7 +335,7 @@ O README do projeto confirma a pasta `postman/` e o relatório `ENTREGA.md`. A p
 
 Os links dos entregáveis e do board não foram disponibilizados. Os documentos locais descrevem a proposta, sem evidência suficiente para declarar sua conclusão.
 
-[Orientações da aula](./Aula-06/README.md) · [Registro local de atividades](./Aula-06/atividades/atividades.md)
+[Orientações da aula](./Aula-06/README.md)
 
 </details>
 
@@ -362,7 +362,7 @@ Composição de cartas por entrevista guiada, com edição e exportação em PDF
 
 **Foco acadêmico:** pelo menos trinta classes utilitárias Tailwind, interface responsiva e documentação com capturas e explicação das classes.
 
-[Orientações da aula](./Aula-07/README.md) · [Registro local de atividades](./Aula-07/atividades/atividades.md)
+[Orientações da aula](./Aula-07/README.md)
 
 </details>
 
@@ -379,7 +379,7 @@ Catálogo de doramas e produções BL com busca, filtros e controle de assistido
 
 **Conceitos documentados no projeto:** JSX, componentes funcionais, props, Virtual DOM, listas com `map()` e `key`, renderização condicional e estado. O README externo detalha as funcionalidades e a execução.
 
-[Orientações da aula](./Aula-08/README.md) · [Registro local de atividades](./Aula-08/atividades/atividades.md)
+[Orientações da aula](./Aula-08/README.md)
 
 </details>
 
@@ -396,7 +396,7 @@ Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.
 
 **Foco da aula:** estado com `useState`, formulários controlados, efeitos com `useEffect`, consumo de APIs e rotas com React Router. O projeto documenta pesquisa de livros por ISBN, armazenamento no navegador e navegação entre suas telas.
 
-[Orientações da aula](./Aula-09/README.md) · [Registro local de atividades](./Aula-09/atividades/atividades.md)
+[Orientações da aula](./Aula-09/README.md)
 
 </details>
 
@@ -446,9 +446,7 @@ frameworks-front-end/
 └── Aula-01/ … Aula-09/         # Uma pasta para cada aula
     ├── Aula-XX.pdf            # Material oficial apresentado em aula
     ├── README.md              # Conteúdos e orientações das atividades
-    ├── Resumo.md              # Documentação técnica aprofundada
-    └── atividades/
-        └── atividades.md      # Registro local de atividades
+    └── Resumo.md              # Documentação técnica aprofundada
 ```
 
 As capturas compartilhadas pela vitrine ficam em `assets/portfolio/`. As implementações das aplicações estão nos repositórios vinculados em cada projeto; este repositório centraliza a documentação acadêmica.
