@@ -1,7 +1,7 @@
 # 🌐 Frameworks Front-end
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-success?style=for-the-badge&logo=git" alt="Status Concluído" />
+  <img src="https://img.shields.io/badge/Projetos-10%20publicados-success?style=for-the-badge&logo=git" alt="10 projetos publicados" />
   <img src="https://img.shields.io/badge/Aulas-01%20a%2009-blue?style=for-the-badge&logo=read-the-docs" alt="Aulas 01 a 09" />
   <img src="https://img.shields.io/badge/Stack-React%20%7C%20Node%20%7C%20Tailwind%20%7C%20Express-61DAFB?style=for-the-badge&logo=react" alt="Tech Stack" />
   <img src="https://img.shields.io/badge/Institui%C3%A7%C3%A3o-SENAI%20Gaspar%20Ricardo%20J%C3%BAnior-red?style=for-the-badge" alt="SENAI" />
@@ -408,7 +408,7 @@ Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.
 - **Integração Completa (Full-stack Front-oriented):** Desenvolver e consumir APIs RESTful com operações CRUD completas, tratamento de erros HTTP, CORS e persistência estruturada;
 - **Boas Práticas de Engenharia e Gestão Ágil:** Aplicar processos de decomposição de requisitos em User Stories e tarefas técnicas, estimativas de esforço, fluxo de branches no Git e definição de pronto (*Definition of Done - DoD*);
 - **Interfaces Modernas e Responsivas:** Dominar o Box Model, Flexbox unidimensional e frameworks utilitários (*Utility-First*) com Tailwind CSS;
-- **Ecossistema React Profissional:** Construir Single Page Applications (SPAs) componetizadas, aplicando fluxo unidirecional de props, reatividade com `useState`, controle de ciclo de vida com `useEffect`, formulários controlados e roteamento dinâmico com `react-router-dom`.
+- **Ecossistema React Profissional:** Construir Single Page Applications (SPAs) componentizadas, aplicando fluxo unidirecional de props, reatividade com `useState`, controle de ciclo de vida com `useEffect`, formulários controlados e roteamento dinâmico com `react-router-dom`.
 
 ---
 
@@ -417,10 +417,12 @@ Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.
 ## 🛠️ Tecnologias e Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,tailwind,postman,git,github,vscode,vercel" alt="Tecnologias Utilizadas" />
+  <img src="https://img.shields.io/badge/Front--end-React%20%7C%20Angular%20%7C%20Vue%20%7C%20Next.js-2563EB?style=flat-square" alt="React, Angular, Vue e Next.js" />
+  <img src="https://img.shields.io/badge/API-Node.js%20%7C%20Express-15803D?style=flat-square" alt="Node.js e Express" />
+  <img src="https://img.shields.io/badge/Estilos-CSS%20%7C%20Tailwind-0E7490?style=flat-square" alt="CSS e Tailwind CSS" />
 </p>
 
-- **Linguagens e Marcação:** HTML5 Semântico, CSS3 Moderno, JavaScript (ES6+) e JSX;
+- **Linguagens e Marcação:** HTML5 Semântico, CSS3 Moderno, JavaScript (ES6+), TypeScript e JSX;
 - **Frameworks e Bibliotecas Front-end:** React.js, React Router DOM, Tailwind CSS (e visão comparativa de Angular, Vue.js e Next.js);
 - **Backend e APIs:** Node.js, Express.js, Body-Parser, CORS e Fetch API;
 - **Ferramentas de Desenvolvimento e Teste:** Git, GitHub, VS Code, Postman, Vercel e Render;
@@ -475,21 +477,23 @@ Abaixo está o mapa completo das aulas desenvolvidas, acompanhado do acesso dire
 
 ## 🚀 Como Executar e Clonar o Portfólio
 
-Para clonar e navegar localmente por toda a documentação e histórico de versões do repositório:
+Este repositório contém documentação e capturas; sua consulta local não exige instalação de dependências. O comando abaixo usa o endereço confirmado no remote `origin`:
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/amorim2002ryan/frameworks-front-end.git
+git clone https://github.com/Ry4nBR/frameworks-front-end.git
 
 # 2. Acesse a pasta do projeto
 cd frameworks-front-end
 
-# 3. Explore as tags de versão das aulas
+# 3. Consulte as tags disponíveis
 git tag -n
 
 # 4. Verifique o histórico de commits estruturados
 git log --oneline --decorate
 ```
+
+Abra `README.md` em um visualizador Markdown para navegar pelo portfólio. Para executar uma aplicação, acesse o badge GitHub de seu card, clone o repositório correspondente e siga as instruções do README do projeto, incluindo dependências e configuração da API quando aplicável.
 
 ---
 
@@ -501,7 +505,7 @@ git log --oneline --decorate
 - **Curso:** Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)
 - **Disciplina:** Frameworks Front-end
 - **Docente:** Prof. Me. Deivison S. Takatu
-- **Autor / Discente:** [Ryan Amorim](https://github.com/amorim2002ryan)
+- **Autor / Discente:** [Ryan Amorim](https://github.com/Ry4nBR)
 
 ---
 
