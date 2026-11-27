@@ -46,12 +46,11 @@ O projeto deve ser versionado utilizando Git, publicado em um repositório no Gi
 
 #### Atividade 01 — Quiz de revisão
 
-Realizado na plataforma [Wayground](https://wayground.com/). O endereço é da plataforma; o link específico do quiz não foi disponibilizado. Não há repositório ou deploy informado para esta atividade.
+Realizado na plataforma [Wayground](https://wayground.com/). O endereço leva à plataforma, não ao quiz específico.
 
 #### Atividade 02 — Meu Projeto React
 
 - Repositório: [Meu Projeto React](https://github.com/Ry4nBR/meu-projeto-react).
-- Deploy: não informado.
 
 ## Atividade em grupo
 
@@ -67,4 +66,3 @@ O relatório deve apresentar:
 ### Atividade 03 — Relatório técnico em grupo
 
 - Repositório: [Relatório Framework Front-end](https://github.com/Ry4nBR/relatorio-framework-front-end).
-- Entrega documental, também vinculada à Aula 01; deploy não informado.
