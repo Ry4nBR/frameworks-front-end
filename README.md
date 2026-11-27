@@ -264,7 +264,9 @@ Comparação das aplicações e das tecnologias estudadas pelo grupo: **Nicolle,
 
 ### Atividade 01 — Pesquisa de projetos com APIs
 
-**Prevista na documentação local:** analisar dez projetos do GitHub, identificar frameworks e APIs consumidas e registrar os resultados em Markdown. Link específico da entrega não disponibilizado.
+Análise de dez projetos do GitHub, com identificação dos frameworks e das APIs consumidas e registro dos resultados em Markdown.
+
+- **Documento da entrega:** [https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md)
 
 ### Atividade 02 — Integração de data e hora
 
@@ -285,12 +287,6 @@ Relógios de diferentes cidades sincronizados com uma API de data e hora.
 
 - **Repositório:** [https://github.com/Ry4nBR/front-end-projeto-express](https://github.com/Ry4nBR/front-end-projeto-express)
 - **Deploy na Vercel:** [https://front-end-projeto-express-sorv.vercel.app/](https://front-end-projeto-express-sorv.vercel.app/)
-
-#### Documentação integrada da entrega
-
-Relatório do backend e do front-end, com registros da implementação e publicação.
-
-- **Documento da entrega:** [https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md)
 
 [Orientações da aula](./Aula-04/README.md)
 
