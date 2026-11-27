@@ -63,6 +63,16 @@ Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
       <p><a href="https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de BL Dorama Watchlist no GitHub" /></a> <a href="https://bl-dorama-watchlist-projeto-react.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir BL Dorama Watchlist na Vercel" /></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://nutrivida-projeto-css.vercel.app/"><img src="./assets/portfolio/nutrivida.png" alt="Captura de tela da aplicação NutriVida" width="480" /></a>
+      <h4>NutriVida</h4>
+      <p><strong>Aula 07 · Atividade 01</strong><br />Autoria: Ryan Amorim</p>
+      <p>Calculadora de IMC com estimativa calórica e sugestões de alimentação.</p>
+      <p><sub>HTML · CSS · JavaScript · Flexbox</sub></p>
+      <p><a href="https://github.com/Ry4nBR/nutrivida-projeto-css"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de NutriVida no GitHub" /></a> <a href="https://nutrivida-projeto-css.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir NutriVida na Vercel" /></a></p>
+    </td>
+  </tr>
 </table>
 
 ### Projetos colaborativos — Aula 03
