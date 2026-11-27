@@ -434,13 +434,20 @@ Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.
 
 O repositório adota um padrão rigoroso de modularização por aula, garantindo rastreabilidade, padronização e facilidade de consulta:
 
-```bash
-Aula-XX/
-├── Aula-XX.pdf    # Material oficial e lâminas apresentadas em aula
-├── README.md      # Visão geral da aula, tópicos abordados e orientações da atividade
-├── Resumo.md      # Documentação técnica aprofundada e fiel ao conteúdo do material
-└── imagens/       # Diagramas, esquemas arquiteturais e capturas de tela (quando aplicável)
+```text
+frameworks-front-end/
+├── README.md                  # Portfólio, projetos publicados e entregáveis
+├── assets/
+│   └── portfolio/             # Dez capturas reais das aplicações (1920 × 1080)
+└── Aula-01/ … Aula-09/         # Uma pasta para cada aula
+    ├── Aula-XX.pdf            # Material oficial apresentado em aula
+    ├── README.md              # Conteúdos e orientações das atividades
+    ├── Resumo.md              # Documentação técnica aprofundada
+    └── atividades/
+        └── atividades.md      # Registro local de atividades
 ```
+
+As capturas compartilhadas pela vitrine ficam em `assets/portfolio/`. As implementações das aplicações estão nos repositórios vinculados em cada projeto; este repositório centraliza a documentação acadêmica.
 
 ---
 
