@@ -311,6 +311,8 @@ Gerenciamento de notas por personagens, com operações CRUD e API REST.
 
 [![Render](https://img.shields.io/badge/Render-4646E3?style=flat-square&logo=render&logoColor=white)](https://sanrio-notes-api.onrender.com) [![Documentação](https://img.shields.io/badge/Documentacao-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/Ry4nBR/sanrio-notes/blob/main/ENTREGA.md)
 
+Para consultar a API, utilize o endpoint [`GET /api/notes`](https://sanrio-notes-api.onrender.com/api/notes). A raiz do serviço retorna HTTP 404; o endpoint de listagem respondeu HTTP 200 na verificação de 27/11/2026.
+
 O README do projeto confirma a pasta `postman/` e o relatório `ENTREGA.md`. A proposta da aula exige coleção com endpoints CRUD, parâmetros, códigos de status e capturas comprobatórias; a presença desses vínculos não representa uma auditoria integral da entrega.
 
 [Orientações da aula](./Aula-05/README.md) · [Registro local de atividades](./Aula-05/atividades/atividades.md)
