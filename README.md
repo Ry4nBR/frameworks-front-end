@@ -381,6 +381,23 @@ Catálogo de doramas e produções BL com busca, filtros e controle de assistido
 
 </details>
 
+<details>
+<summary><strong>Aula 09 — Projeto React: Estado e Roteamento</strong></summary>
+
+### Atividade 01 — ReadVerse
+
+**Autoria:** Ryan Amorim. **Tecnologias:** React · JavaScript · Vite · React Router.
+
+Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/readverse) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://readverse-blue.vercel.app/)
+
+**Foco da aula:** estado com `useState`, formulários controlados, efeitos com `useEffect`, consumo de APIs e rotas com React Router. O projeto documenta pesquisa de livros por ISBN, armazenamento no navegador e navegação entre suas telas.
+
+[Orientações da aula](./Aula-09/README.md) · [Registro local de atividades](./Aula-09/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
