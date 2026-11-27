@@ -53,7 +53,22 @@ Criação e configuração de uma coleção no Postman documentando os quatro en
 
 ### Repositórios das atividades
 
+#### Atividade 01 — Atualização do repositório
+
+- Repositório: [Frameworks Front-end](https://github.com/Ry4nBR/frameworks-front-end).
+- O envio do comprovante pelo formulário institucional não está documentado localmente.
+
+#### Atividade 02 — Sanrio Notes
+
+- Repositório do front-end e backend: [Sanrio Notes](https://github.com/Ry4nBR/sanrio-notes).
+- Deploy do front-end na Vercel: [Sanrio Notes](https://sanrio-notes.vercel.app/).
+- Backend no Render: [Sanrio Notes API](https://sanrio-notes-api.onrender.com).
+- Endpoint para listagem: [`GET /api/notes`](https://sanrio-notes-api.onrender.com/api/notes). A raiz do serviço não possui página de apresentação e retorna HTTP 404.
+- Documentação: [Relatório de entrega](https://github.com/Ry4nBR/sanrio-notes/blob/main/ENTREGA.md).
+
+O projeto utiliza React e Vite no front-end e Node.js/Express com persistência em JSON no backend. O README do projeto identifica a coleção na pasta `postman/`.
+
+### Repositórios de exemplo do docente
+
 - Backend de exemplo: [https://github.com/deivisontakatu/exemplo-api-backend](https://github.com/deivisontakatu/exemplo-api-backend)
 - Frontend de exemplo: [https://github.com/deivisontakatu/exemplo-api-frontend](https://github.com/deivisontakatu/exemplo-api-frontend)
-
-> Demais links serão adicionados após a conclusão das atividades.
