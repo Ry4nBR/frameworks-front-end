@@ -43,6 +43,10 @@ A atividade prática consiste no planejamento e estruturação da gestão das ta
 3. Estruturação do fluxo de trabalho com quadro Kanban, convenções de branches no Git e definição clara dos critérios de conclusão (Definition of Done);
 4. Documentação de todo o processo em um arquivo Markdown e utilização do board configurado para o acompanhamento contínuo do projeto.
 
+### Repositório da atividade
+
+**Gestão do Projeto Integrador Interdisciplinar (PII):** os links do repositório, do documento de planejamento e do board não foram disponibilizados. Não há deploy informado para esta entrega. A documentação local descreve a atividade prevista, sem evidência suficiente para declarar sua conclusão.
+
 ### Repositórios complementares de referência
 
 - Gestão de projetos: [https://github.com/deivisontakatu/aula-gestao](https://github.com/deivisontakatu/aula-gestao)
