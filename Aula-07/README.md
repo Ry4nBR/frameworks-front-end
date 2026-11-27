@@ -55,6 +55,22 @@ Desenvolvimento de uma interface utilizando o framework Tailwind CSS:
 1. Utilização de pelo menos 30 classes utilitárias diferentes do Tailwind CSS, contemplando cores, tipografia, espaçamentos, dimensões, bordas, posicionamento, flexbox, grid e responsividade;
 2. Organização e entrega em repositório no GitHub com documentação em Markdown contendo capturas de tela do código, da aplicação em execução, lista explicativa das classes utilizadas e o link do projeto.
 
+### Repositórios das atividades
+
+#### Atividade 01 — NutriVida
+
+Calculadora de IMC com estimativa calórica e sugestões de alimentação, desenvolvida com HTML, CSS e JavaScript, aplicando Box Model e Flexbox.
+
+- Repositório: [NutriVida](https://github.com/Ry4nBR/nutrivida-projeto-css).
+- Deploy na Vercel: [NutriVida](https://nutrivida-projeto-css.vercel.app/).
+
+#### Atividade 02 — Gerador de Cartas de Amor
+
+Interface em HTML, JavaScript e Tailwind CSS para composição de cartas por entrevista guiada, com edição e exportação em PDF.
+
+- Repositório: [Gerador de Cartas de Amor](https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind).
+- Deploy na Vercel: [Gerador de Cartas de Amor](https://gerador-de-cartas-de-amor-projeto-t.vercel.app/).
+
 ### Repositórios e materiais complementares de referência
 
 - Repositório de apoio CSS: [https://github.com/deivisontakatu/aula-css](https://github.com/deivisontakatu/aula-css)
