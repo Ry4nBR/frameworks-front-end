@@ -133,6 +133,14 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
       <p><sub>Next.js · React · TypeScript · Tailwind CSS</sub></p>
       <p><a href="https://github.com/Felipe-Pinheiro-Lopes/projeto-next"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Next.js no GitHub" /></a> <a href="https://projeto-next-nu.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Next.js na Vercel" /></a></p>
     </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://projeto-vue-vert.vercel.app/"><img src="./assets/portfolio/projeto-vue.png" alt="Captura de tela da aplicação Projeto Vue" width="480" /></a>
+      <h4>Projeto Vue</h4>
+      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Henrique</p>
+      <p>Aplicação inicial para explorar a estrutura e o ambiente de desenvolvimento Vue.</p>
+      <p><sub>Vue 3 · Vite · TypeScript</sub></p>
+      <p><a href="https://github.com/RickRazz0/projeto-vue"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Vue no GitHub" /></a> <a href="https://projeto-vue-vert.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Vue na Vercel" /></a></p>
+    </td>
   </tr>
 </table>
 
