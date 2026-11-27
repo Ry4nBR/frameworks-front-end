@@ -364,6 +364,23 @@ Composição de cartas por entrevista guiada, com edição e exportação em PDF
 
 </details>
 
+<details>
+<summary><strong>Aula 08 — Projeto React: Fundamentos</strong></summary>
+
+### Atividade 01 — BL Dorama Watchlist
+
+**Autoria:** Ryan Amorim. **Tecnologias:** React · JavaScript · CSS.
+
+Catálogo de doramas e produções BL com busca, filtros e controle de assistidos.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://bl-dorama-watchlist-projeto-react.vercel.app/)
+
+**Conceitos documentados no projeto:** JSX, componentes funcionais, props, Virtual DOM, listas com `map()` e `key`, renderização condicional e estado. O README externo detalha as funcionalidades e a execução.
+
+[Orientações da aula](./Aula-08/README.md) · [Registro local de atividades](./Aula-08/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
