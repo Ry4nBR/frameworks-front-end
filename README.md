@@ -200,6 +200,63 @@ Proposta: relatório em PDF com no mínimo cinco páginas sobre características
 
 </details>
 
+<details>
+<summary><strong>Aula 03 — Projetos com Frameworks Front-end</strong></summary>
+
+### Atividade 01 — Projetos desenvolvidos pelos integrantes
+
+A proposta local reúne quatro frameworks e a cópia/importação de um projeto existente, com versionamento e comparação técnica.
+
+#### Nicolle — Projeto Angular
+
+**Autoria:** Nicolle. **Tecnologias:** Angular · Node.js · Express · SSR.
+
+Consulta de clima, previsão e qualidade do ar com integração ao OpenWeather.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Atividades-SENAI/meu-app-angular) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://meu-app-angular-omega.vercel.app/)
+
+#### Bianca — Projeto React
+
+**Autoria:** Bianca. **Tecnologias:** React · JavaScript · Create React App.
+
+Estética Academy: quiz educacional de Biomedicina Estética com resultados comentados.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/biancaciriloads/projeto-react-01) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://projeto-react-01-kohl.vercel.app/)
+
+#### Felipe — Projeto Next.js
+
+**Autoria:** Felipe. **Tecnologias:** Next.js · React · TypeScript · Tailwind CSS.
+
+Landing page institucional com apresentação de serviços e alternância de tema.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Felipe-Pinheiro-Lopes/projeto-next) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://projeto-next-nu.vercel.app/)
+
+#### Henrique — Projeto Vue
+
+**Autoria:** Henrique. **Tecnologias:** Vue 3 · Vite · TypeScript.
+
+Aplicação inicial para explorar a estrutura e o ambiente de desenvolvimento Vue.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RickRazz0/projeto-vue) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://projeto-vue-vert.vercel.app/)
+
+#### Ryan — ArchFlow PT-BR
+
+Participação com cópia/importação de projeto existente e documentação em português de uma ferramenta de diagramas de arquitetura. **Integrante:** Ryan Amorim. **Tecnologias documentadas:** Next.js, TypeScript, React Flow e Mermaid. O projeto original não é apresentado como criação integral do integrante. Deploy não informado.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/archflow-pt-br)
+
+#### Relatório comparativo de frameworks
+
+Comparação das aplicações e das tecnologias estudadas pelo grupo: **Nicolle, Bianca, Felipe, Henrique e Ryan**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-comparativo-frameworks)
+
+A documentação local inclui a comparação ao final da atividade prática, sem numeração própria. O repositório do relatório se identifica como **Aula 03 — Atividade 1**; mantém-se sua associação à Atividade 01.
+
+[Orientações da aula](./Aula-03/README.md) · [Registro local de atividades](./Aula-03/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
