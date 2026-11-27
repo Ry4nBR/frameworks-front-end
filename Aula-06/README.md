@@ -45,7 +45,7 @@ A atividade prática consiste no planejamento e estruturação da gestão das ta
 
 ### Repositório da atividade
 
-**Gestão do Projeto Integrador Interdisciplinar (PII):** os links do repositório, do documento de planejamento e do board não foram disponibilizados. Não há deploy informado para esta entrega. A documentação local descreve a atividade prevista, sem evidência suficiente para declarar sua conclusão.
+**Gestão do Projeto Integrador Interdisciplinar (PII):** os links dos entregáveis não foram fornecidos na lista atual. A documentação local apresenta o planejamento previsto para a atividade.
 
 ### Repositórios complementares de referência
 
