@@ -9,6 +9,8 @@
 
 ---
 
+<a id="visao-geral"></a>
+
 ## 📖 Visão Geral
 
 Repositório e **portfólio acadêmico profissional** destinado ao registro, documentação e consolidação técnica dos conhecimentos e projetos desenvolvidos ao longo da disciplina de **Frameworks Front-end**, integrante do curso de **Análise e Desenvolvimento de Sistemas (ADS)** da Faculdade de Tecnologia SENAI Antoine Skaf / SENAI Gaspar Ricardo Júnior.
@@ -16,6 +18,23 @@ Repositório e **portfólio acadêmico profissional** destinado ao registro, doc
 O repositório reúne todo o ecossistema trabalhado em aula pelo docente **Prof. Me. Deivison S. Takatu**, compreendendo desde os fundamentos e ecossistema de desenvolvimento, arquiteturas de frameworks SPA/SSR, integração e consumo de APIs REST, criação de backend em Node.js/Express, gestão ágil de projetos com Scrum/Kanban, estilização moderna com Tailwind CSS e aprofundamento prático em React (componentes funcionais, hooks, Virtual DOM, formulários controlados e roteamento client-side).
 
 ---
+
+## 🧭 Índice de Navegação
+
+- [Visão geral](#visao-geral)
+- [Projetos publicados](#projetos-publicados)
+- [Atividades e entregáveis](#atividades-e-entregaveis)
+- [Objetivos de aprendizagem](#objetivos-de-aprendizagem)
+- [Tecnologias e ferramentas](#tecnologias-e-ferramentas)
+- [Organização do repositório](#organizacao-do-repositorio)
+- [Trilha evolutiva das aulas](#trilha-evolutiva-das-aulas)
+- [Como executar e clonar o portfólio](#como-executar)
+- [Contexto acadêmico](#contexto-academico)
+- [Licença](#licenca)
+
+---
+
+<a id="objetivos-de-aprendizagem"></a>
 
 ## 🎯 Objetivos de Aprendizagem
 
@@ -26,6 +45,8 @@ O repositório reúne todo o ecossistema trabalhado em aula pelo docente **Prof.
 - **Ecossistema React Profissional:** Construir Single Page Applications (SPAs) componetizadas, aplicando fluxo unidirecional de props, reatividade com `useState`, controle de ciclo de vida com `useEffect`, formulários controlados e roteamento dinâmico com `react-router-dom`.
 
 ---
+
+<a id="tecnologias-e-ferramentas"></a>
 
 ## 🛠️ Tecnologias e Ferramentas
 
@@ -41,6 +62,8 @@ O repositório reúne todo o ecossistema trabalhado em aula pelo docente **Prof.
 
 ---
 
+<a id="organizacao-do-repositorio"></a>
+
 ## 📂 Organização do Repositório
 
 O repositório adota um padrão rigoroso de modularização por aula, garantindo rastreabilidade, padronização e facilidade de consulta:
@@ -54,6 +77,8 @@ Aula-XX/
 ```
 
 ---
+
+<a id="trilha-evolutiva-das-aulas"></a>
 
 ## 📚 Trilha Evolutiva das Aulas
 
@@ -72,6 +97,8 @@ Abaixo está o mapa completo das aulas desenvolvidas, acompanhado do acesso dire
 | **09** | **Projeto React: Estado e Roteamento** | Hook `useState`, formulários com campos controlados, efeitos e limpeza com `useEffect`, consumo de APIs e rotas com React Router. | [README](./Aula-09/README.md) • [Resumo](./Aula-09/Resumo.md) • [PDF](./Aula-09/Aula-09.pdf) |
 
 ---
+
+<a id="como-executar"></a>
 
 ## 🚀 Como Executar e Clonar o Portfólio
 
@@ -93,6 +120,8 @@ git log --oneline --decorate
 
 ---
 
+<a id="contexto-academico"></a>
+
 ## 🏛️ Contexto Acadêmico
 
 - **Instituição:** Faculdade de Tecnologia SENAI Antoine Skaf / SENAI Gaspar Ricardo Júnior
@@ -102,6 +131,8 @@ git log --oneline --decorate
 - **Autor / Discente:** [Ryan Amorim](https://github.com/amorim2002ryan)
 
 ---
+
+<a id="licenca"></a>
 
 ## 📜 Licença
 
