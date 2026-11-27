@@ -54,6 +54,14 @@ Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
       <p><sub>React · JavaScript · Vite · React Router</sub></p>
       <p><a href="https://github.com/Ry4nBR/readverse"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de ReadVerse no GitHub" /></a> <a href="https://readverse-blue.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir ReadVerse na Vercel" /></a></p>
     </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://bl-dorama-watchlist-projeto-react.vercel.app/"><img src="./assets/portfolio/bl-dorama-watchlist.png" alt="Captura de tela da aplicação BL Dorama Watchlist" width="480" /></a>
+      <h4>BL Dorama Watchlist</h4>
+      <p><strong>Aula 08 · Atividade 01</strong><br />Autoria: Ryan Amorim</p>
+      <p>Catálogo de doramas e produções BL com busca, filtros e controle de assistidos.</p>
+      <p><sub>React · JavaScript · CSS</sub></p>
+      <p><a href="https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de BL Dorama Watchlist no GitHub" /></a> <a href="https://bl-dorama-watchlist-projeto-react.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir BL Dorama Watchlist na Vercel" /></a></p>
+    </td>
   </tr>
 </table>
 
