@@ -72,6 +72,14 @@ Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
       <p><sub>HTML · CSS · JavaScript · Flexbox</sub></p>
       <p><a href="https://github.com/Ry4nBR/nutrivida-projeto-css"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de NutriVida no GitHub" /></a> <a href="https://nutrivida-projeto-css.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir NutriVida na Vercel" /></a></p>
     </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://gerador-de-cartas-de-amor-projeto-t.vercel.app/"><img src="./assets/portfolio/gerador-de-cartas-de-amor.png" alt="Captura de tela da aplicação Gerador de Cartas de Amor" width="480" /></a>
+      <h4>Gerador de Cartas de Amor</h4>
+      <p><strong>Aula 07 · Atividade 02</strong><br />Autoria: Ryan Amorim</p>
+      <p>Composição de cartas por entrevista guiada, com edição e exportação em PDF.</p>
+      <p><sub>HTML · JavaScript · Tailwind CSS</sub></p>
+      <p><a href="https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Gerador de Cartas de Amor no GitHub" /></a> <a href="https://gerador-de-cartas-de-amor-projeto-t.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Gerador de Cartas de Amor na Vercel" /></a></p>
+    </td>
   </tr>
 </table>
 
