@@ -337,6 +337,33 @@ Os links dos entregáveis e do board não foram disponibilizados. Os documentos 
 
 </details>
 
+<details>
+<summary><strong>Aula 07 — Frameworks CSS e Estilização</strong></summary>
+
+### Atividade 01 — NutriVida
+
+**Autoria:** Ryan Amorim. **Tecnologias:** HTML · CSS · JavaScript · Flexbox.
+
+Calculadora de IMC com estimativa calórica e sugestões de alimentação.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/nutrivida-projeto-css) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://nutrivida-projeto-css.vercel.app/)
+
+**Foco acadêmico:** CSS externo, Box Model em vinte elementos e aplicação de propriedades Flexbox. O README do projeto documenta o atendimento desses requisitos.
+
+### Atividade 02 — Gerador de Cartas de Amor
+
+**Autoria:** Ryan Amorim. **Tecnologias:** HTML · JavaScript · Tailwind CSS.
+
+Composição de cartas por entrevista guiada, com edição e exportação em PDF.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://gerador-de-cartas-de-amor-projeto-t.vercel.app/)
+
+**Foco acadêmico:** pelo menos trinta classes utilitárias Tailwind, interface responsiva e documentação com capturas e explicação das classes.
+
+[Orientações da aula](./Aula-07/README.md) · [Registro local de atividades](./Aula-07/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
