@@ -58,16 +58,15 @@ Ao final, deverá ser realizada uma breve comparação entre as quatro tecnologi
 
 ### Repositórios das atividades
 
-#### Atividade 01 — Projetos dos integrantes
+#### Atividade 1.1 — Projetos dos integrantes
 
 - **Nicolle — Projeto Angular:** [Repositório GitHub](https://github.com/Atividades-SENAI/meu-app-angular) · [Deploy na Vercel](https://meu-app-angular-omega.vercel.app/).
 - **Bianca — Projeto React (Estética Academy):** [Repositório GitHub](https://github.com/biancaciriloads/projeto-react-01) · [Deploy na Vercel](https://projeto-react-01-kohl.vercel.app/).
 - **Felipe — Projeto Next.js:** [Repositório GitHub](https://github.com/Felipe-Pinheiro-Lopes/projeto-next) · [Deploy na Vercel](https://projeto-next-nu.vercel.app/).
 - **Henrique — Projeto Vue:** [Repositório GitHub](https://github.com/RickRazz0/projeto-vue) · [Deploy na Vercel](https://projeto-vue-vert.vercel.app/).
-- **Ryan — ArchFlow PT-BR:** [Repositório GitHub](https://github.com/Ry4nBR/archflow-pt-br). Cópia/importação de projeto existente com documentação em português; deploy não informado.
+- **Ryan — ArchFlow PT-BR:** [Repositório GitHub](https://github.com/Ry4nBR/archflow-pt-br).
 
-#### Relatório comparativo de frameworks
+#### Atividade 1.2 — Relatório comparativo de frameworks
 
 - Repositório: [Relatório Comparativo de Frameworks](https://github.com/Ry4nBR/relatorio-comparativo-frameworks).
 - Integrantes: Nicolle, Bianca, Felipe, Henrique e Ryan.
-- O relatório está associado à Atividade 01, conforme sua identificação no repositório; a documentação local não estabelece uma numeração própria. Deploy não informado.
