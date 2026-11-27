@@ -177,6 +177,29 @@ Repositório do relatório técnico associado ao estudo de frameworks, também v
 
 </details>
 
+<details>
+<summary><strong>Aula 02 — Ambiente de Desenvolvimento</strong></summary>
+
+### Atividade 01 — Quiz de revisão
+
+Realizado na plataforma [Wayground](https://wayground.com/). O endereço leva à plataforma; o link específico do quiz não foi disponibilizado.
+
+### Atividade 02 — Meu Projeto React
+
+Criação de aplicação React no ambiente de desenvolvimento, com versionamento no GitHub. **Autoria:** Ryan Amorim. **Tecnologias:** React, Node.js e npm.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/meu-projeto-react)
+
+### Atividade 03 — Relatório técnico em grupo
+
+Proposta: relatório em PDF com no mínimo cinco páginas sobre características, vantagens, aplicações no mercado e exemplo de uso de um framework. O repositório foi informado como entrega; os demais integrantes e a conferência dos requisitos do PDF não estão documentados localmente.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-framework-front-end)
+
+[Orientações da aula](./Aula-02/README.md) · [Registro local de atividades](./Aula-02/atividades/atividades.md)
+
+</details>
+
 ---
 
 <a id="objetivos-de-aprendizagem"></a>
