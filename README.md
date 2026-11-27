@@ -90,6 +90,14 @@ Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
       <p><sub>React · Vite · Node.js · Express</sub></p>
       <p><a href="https://github.com/Ry4nBR/sanrio-notes"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Sanrio Notes no GitHub" /></a> <a href="https://sanrio-notes.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Sanrio Notes na Vercel" /></a></p>
     </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://front-end-projeto-express-sorv.vercel.app/"><img src="./assets/portfolio/front-end-projeto-express.png" alt="Captura de tela da aplicação Front-end Projeto Express" width="480" /></a>
+      <h4>Front-end Projeto Express</h4>
+      <p><strong>Aula 04 · Atividade 2.2</strong><br />Autoria: Ryan Amorim</p>
+      <p>Relógios de diferentes cidades sincronizados com uma API de data e hora.</p>
+      <p><sub>HTML · CSS · JavaScript · Fetch API</sub></p>
+      <p><a href="https://github.com/Ry4nBR/front-end-projeto-express"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Front-end Projeto Express no GitHub" /></a> <a href="https://front-end-projeto-express-sorv.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Front-end Projeto Express na Vercel" /></a></p>
+    </td>
   </tr>
 </table>
 
