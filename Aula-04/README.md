@@ -53,4 +53,18 @@ A API e o Front-end devem ser organizados em repositórios separados no GitHub, 
 
 ### Repositórios das atividades
 
-> Links serão adicionados após a conclusão das atividades.
+#### Atividade 01 — Pesquisa de projetos com APIs
+
+O link da entrega não foi disponibilizado. A documentação local descreve a proposta, sem comprovação suficiente de sua conclusão.
+
+#### Atividade 2.1 — Projeto Express (backend)
+
+- Repositório: [API Projeto Express](https://github.com/Ry4nBR/api-projeto-express).
+- Deploy da API no Render: [Projeto Express](https://projeto-express-iqa3.onrender.com/).
+
+#### Atividade 2.2 — Front-end Projeto Express
+
+- Repositório: [Front-end Projeto Express](https://github.com/Ry4nBR/front-end-projeto-express).
+- Deploy na Vercel: [Front-end Projeto Express](https://front-end-projeto-express-sorv.vercel.app/).
+
+O front-end consome a API de data e hora do backend. A implementação e a publicação dos dois serviços estão reunidas na [documentação da entrega da Aula 04](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md).
