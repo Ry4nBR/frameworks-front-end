@@ -42,9 +42,16 @@ A atividade prática da aula consiste no desenvolvimento de uma aplicação Reac
 
 O projeto deve ser versionado utilizando Git, publicado em um repositório no GitHub e posteriormente disponibilizado online por meio de um deploy na Vercel.
 
-### Repositório da atividade
+### Repositórios das atividades
 
-> Link será adicionado após a conclusão da atividade.
+#### Atividade 01 — Quiz de revisão
+
+Realizado na plataforma [Wayground](https://wayground.com/). O endereço é da plataforma; o link específico do quiz não foi disponibilizado. Não há repositório ou deploy informado para esta atividade.
+
+#### Atividade 02 — Meu Projeto React
+
+- Repositório: [Meu Projeto React](https://github.com/Ry4nBR/meu-projeto-react).
+- Deploy: não informado.
 
 ## Atividade em grupo
 
@@ -57,6 +64,7 @@ O relatório deve apresentar:
 - Aplicações no mercado;
 - Exemplo de utilização em um projeto Web.
 
-### Relatório
+### Atividade 03 — Relatório técnico em grupo
 
-> Link será adicionado após a conclusão da atividade.
+- Repositório: [Relatório Framework Front-end](https://github.com/Ry4nBR/relatorio-framework-front-end).
+- Entrega documental, também vinculada à Aula 01; deploy não informado.
