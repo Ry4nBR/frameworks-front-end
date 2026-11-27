@@ -105,6 +105,18 @@ Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
 
 Projetos publicados pelos integrantes da atividade coletiva, explorando **Angular, React, Next.js e Vue.js**. A autoria individual de cada aplicação é indicada no respectivo card. A participação de Ryan com o ArchFlow PT-BR está documentada nos entregáveis da aula.
 
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://meu-app-angular-omega.vercel.app/"><img src="./assets/portfolio/meu-app-angular.png" alt="Captura de tela da aplicação Projeto Angular" width="480" /></a>
+      <h4>Projeto Angular</h4>
+      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Nicolle</p>
+      <p>Consulta de clima, previsão e qualidade do ar com integração ao OpenWeather.</p>
+      <p><sub>Angular · Node.js · Express · SSR</sub></p>
+      <p><a href="https://github.com/Atividades-SENAI/meu-app-angular"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Angular no GitHub" /></a> <a href="https://meu-app-angular-omega.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Angular na Vercel" /></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
