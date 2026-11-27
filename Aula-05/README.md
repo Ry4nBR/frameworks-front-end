@@ -62,9 +62,6 @@ Criação e configuração de uma coleção no Postman documentando os quatro en
 
 - Repositório do front-end e backend: [Sanrio Notes](https://github.com/Ry4nBR/sanrio-notes).
 - Deploy do front-end na Vercel: [Sanrio Notes](https://sanrio-notes.vercel.app/).
-- Backend no Render: [Sanrio Notes API](https://sanrio-notes-api.onrender.com).
-- Endpoint para listagem: [`GET /api/notes`](https://sanrio-notes-api.onrender.com/api/notes). A raiz do serviço não possui página de apresentação e retorna HTTP 404.
-- Documentação: [Relatório de entrega](https://github.com/Ry4nBR/sanrio-notes/blob/main/ENTREGA.md).
 
 O projeto utiliza React e Vite no front-end e Node.js/Express com persistência em JSON no backend. O README do projeto identifica a coleção na pasta `postman/`.
 
