@@ -32,6 +32,19 @@ O resumo completo do conteúdo apresentado está disponível em:
 
 A atividade prática da aula consiste no desenvolvimento de um projeto utilizando HTML, CSS e JavaScript, com versionamento no GitHub e deploy utilizando a Vercel.
 
-### Repositório da atividade
+### Repositórios das atividades
 
-> Link será adicionado após a conclusão da atividade.
+#### Atividade 01 — Projeto Roguelike React
+
+- Repositório: [Projeto Roguelike React](https://github.com/Ry4nBR/projeto-roguelike-react).
+- Deploy: não informado.
+
+#### Atividade 02 — Repositório da disciplina
+
+- Repositório: [Frameworks Front-end](https://github.com/Ry4nBR/frameworks-front-end).
+- Documentação acadêmica e portfólio; deploy próprio não informado.
+
+#### Atividade 03 — Relatório sobre framework front-end
+
+- Repositório: [Relatório Framework Front-end](https://github.com/Ry4nBR/relatorio-framework-front-end).
+- Entrega documental, também vinculada à Aula 02; deploy não informado.
