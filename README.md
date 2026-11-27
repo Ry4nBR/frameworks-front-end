@@ -34,6 +34,36 @@ O repositório reúne todo o ecossistema trabalhado em aula pelo docente **Prof.
 
 ---
 
+<a id="projetos-publicados"></a>
+
+## 🖼️ Projetos Publicados
+
+Aplicações publicadas na Vercel, com capturas reais e acesso ao código-fonte. Os detalhes das entregas e das APIs estão na seção seguinte.
+
+### Projetos individuais
+
+Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://readverse-blue.vercel.app/"><img src="./assets/portfolio/readverse.png" alt="Captura de tela da aplicação ReadVerse" width="480" /></a>
+      <h4>ReadVerse</h4>
+      <p><strong>Aula 09 · Atividade 01</strong><br />Autoria: Ryan Amorim</p>
+      <p>Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.</p>
+      <p><sub>React · JavaScript · Vite · React Router</sub></p>
+      <p><a href="https://github.com/Ry4nBR/readverse"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de ReadVerse no GitHub" /></a> <a href="https://readverse-blue.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir ReadVerse na Vercel" /></a></p>
+    </td>
+  </tr>
+</table>
+
+### Projetos colaborativos — Aula 03
+
+Projetos publicados pelos integrantes da atividade coletiva, explorando **Angular, React, Next.js e Vue.js**. A autoria individual de cada aplicação é indicada no respectivo card. A participação de Ryan com o ArchFlow PT-BR está documentada nos entregáveis da aula.
+
+
+---
+
 <a id="objetivos-de-aprendizagem"></a>
 
 ## 🎯 Objetivos de Aprendizagem
