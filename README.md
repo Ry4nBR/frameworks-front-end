@@ -115,6 +115,14 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
       <p><sub>Angular · Node.js · Express · SSR</sub></p>
       <p><a href="https://github.com/Atividades-SENAI/meu-app-angular"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Angular no GitHub" /></a> <a href="https://meu-app-angular-omega.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Angular na Vercel" /></a></p>
     </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://projeto-react-01-kohl.vercel.app/"><img src="./assets/portfolio/projeto-react.png" alt="Captura de tela da aplicação Projeto React" width="480" /></a>
+      <h4>Projeto React</h4>
+      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Bianca</p>
+      <p>Estética Academy: quiz educacional de Biomedicina Estética com resultados comentados.</p>
+      <p><sub>React · JavaScript · Create React App</sub></p>
+      <p><a href="https://github.com/biancaciriloads/projeto-react-01"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto React no GitHub" /></a> <a href="https://projeto-react-01-kohl.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto React na Vercel" /></a></p>
+    </td>
   </tr>
 </table>
 
