@@ -159,19 +159,19 @@ Expanda cada aula para consultar projetos, autoria e vínculos de entrega. Os li
 
 Projeto introdutório com React e versionamento no GitHub. **Autoria:** Ryan Amorim.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/projeto-roguelike-react)
+- **Repositório:** [https://github.com/Ry4nBR/projeto-roguelike-react](https://github.com/Ry4nBR/projeto-roguelike-react)
 
 ### Atividade 02 — Repositório da disciplina
 
 Organização dos materiais, resumos e atividades neste portfólio. **Autoria:** Ryan Amorim. **Ferramentas:** Markdown, Git e GitHub.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/frameworks-front-end)
+- **Repositório:** [https://github.com/Ry4nBR/frameworks-front-end](https://github.com/Ry4nBR/frameworks-front-end)
 
 ### Atividade 03 — Relatório sobre framework front-end
 
 Repositório do relatório técnico associado ao estudo de frameworks, também vinculado à Aula 02.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-framework-front-end)
+- **Repositório:** [https://github.com/Ry4nBR/relatorio-framework-front-end](https://github.com/Ry4nBR/relatorio-framework-front-end)
 
 [Orientações da aula](./Aula-01/README.md)
 
@@ -188,13 +188,13 @@ Realizado na plataforma [Wayground](https://wayground.com/). O endereço leva à
 
 Criação de aplicação React no ambiente de desenvolvimento, com versionamento no GitHub. **Autoria:** Ryan Amorim. **Tecnologias:** React, Node.js e npm.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/meu-projeto-react)
+- **Repositório:** [https://github.com/Ry4nBR/meu-projeto-react](https://github.com/Ry4nBR/meu-projeto-react)
 
 ### Atividade 03 — Relatório técnico em grupo
 
 Proposta: relatório em PDF com no mínimo cinco páginas sobre características, vantagens, aplicações no mercado e exemplo de uso de um framework. O repositório foi informado como entrega; os demais integrantes e a conferência dos requisitos do PDF não estão documentados localmente.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-framework-front-end)
+- **Repositório:** [https://github.com/Ry4nBR/relatorio-framework-front-end](https://github.com/Ry4nBR/relatorio-framework-front-end)
 
 [Orientações da aula](./Aula-02/README.md)
 
@@ -213,7 +213,8 @@ A proposta local reúne quatro frameworks e a cópia/importação de um projeto 
 
 Consulta de clima, previsão e qualidade do ar com integração ao OpenWeather.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Atividades-SENAI/meu-app-angular) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://meu-app-angular-omega.vercel.app/)
+- **Repositório:** [https://github.com/Atividades-SENAI/meu-app-angular](https://github.com/Atividades-SENAI/meu-app-angular)
+- **Deploy na Vercel:** [https://meu-app-angular-omega.vercel.app/](https://meu-app-angular-omega.vercel.app/)
 
 #### Bianca — Projeto React
 
@@ -221,7 +222,8 @@ Consulta de clima, previsão e qualidade do ar com integração ao OpenWeather.
 
 Estética Academy: quiz educacional de Biomedicina Estética com resultados comentados.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/biancaciriloads/projeto-react-01) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://projeto-react-01-kohl.vercel.app/)
+- **Repositório:** [https://github.com/biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01)
+- **Deploy na Vercel:** [https://projeto-react-01-kohl.vercel.app/](https://projeto-react-01-kohl.vercel.app/)
 
 #### Felipe — Projeto Next.js
 
@@ -229,7 +231,8 @@ Estética Academy: quiz educacional de Biomedicina Estética com resultados come
 
 Landing page institucional com apresentação de serviços e alternância de tema.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Felipe-Pinheiro-Lopes/projeto-next) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://projeto-next-nu.vercel.app/)
+- **Repositório:** [https://github.com/Felipe-Pinheiro-Lopes/projeto-next](https://github.com/Felipe-Pinheiro-Lopes/projeto-next)
+- **Deploy na Vercel:** [https://projeto-next-nu.vercel.app/](https://projeto-next-nu.vercel.app/)
 
 #### Henrique — Projeto Vue
 
@@ -237,19 +240,20 @@ Landing page institucional com apresentação de serviços e alternância de tem
 
 Aplicação inicial para explorar a estrutura e o ambiente de desenvolvimento Vue.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RickRazz0/projeto-vue) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://projeto-vue-vert.vercel.app/)
+- **Repositório:** [https://github.com/RickRazz0/projeto-vue](https://github.com/RickRazz0/projeto-vue)
+- **Deploy na Vercel:** [https://projeto-vue-vert.vercel.app/](https://projeto-vue-vert.vercel.app/)
 
 #### Ryan — ArchFlow PT-BR
 
 Participação com cópia/importação de projeto existente e documentação em português de uma ferramenta de diagramas de arquitetura. **Integrante:** Ryan Amorim. **Tecnologias documentadas:** Next.js, TypeScript, React Flow e Mermaid. O projeto original não é apresentado como criação integral do integrante.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/archflow-pt-br)
+- **Repositório:** [https://github.com/Ry4nBR/archflow-pt-br](https://github.com/Ry4nBR/archflow-pt-br)
 
 ### Atividade 1.2 — Relatório comparativo de frameworks
 
 Comparação das aplicações e das tecnologias estudadas pelo grupo: **Nicolle, Bianca, Felipe, Henrique e Ryan**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-comparativo-frameworks)
+- **Repositório:** [https://github.com/Ry4nBR/relatorio-comparativo-frameworks](https://github.com/Ry4nBR/relatorio-comparativo-frameworks)
 
 [Orientações da aula](./Aula-03/README.md)
 
@@ -270,7 +274,8 @@ Comparação das aplicações e das tecnologias estudadas pelo grupo: **Nicolle,
 
 API de consulta de data e hora. **Tecnologias:** Node.js, Express e CORS.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/api-projeto-express) [![Render](https://img.shields.io/badge/Render-4646E3?style=flat-square&logo=render&logoColor=white)](https://projeto-express-iqa3.onrender.com/)
+- **Repositório:** [https://github.com/Ry4nBR/api-projeto-express](https://github.com/Ry4nBR/api-projeto-express)
+- **Deploy da API no Render:** [https://projeto-express-iqa3.onrender.com/](https://projeto-express-iqa3.onrender.com/)
 
 #### Atividade 2.2 — Front-end Projeto Express
 
@@ -278,13 +283,14 @@ API de consulta de data e hora. **Tecnologias:** Node.js, Express e CORS.
 
 Relógios de diferentes cidades sincronizados com uma API de data e hora.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/front-end-projeto-express) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://front-end-projeto-express-sorv.vercel.app/)
+- **Repositório:** [https://github.com/Ry4nBR/front-end-projeto-express](https://github.com/Ry4nBR/front-end-projeto-express)
+- **Deploy na Vercel:** [https://front-end-projeto-express-sorv.vercel.app/](https://front-end-projeto-express-sorv.vercel.app/)
 
 #### Documentação integrada da entrega
 
 Relatório do backend e do front-end, com registros da implementação e publicação.
 
-[![Documentação](https://img.shields.io/badge/Documentacao-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md)
+- **Documento da entrega:** [https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md](https://github.com/Ry4nBR/api-projeto-express/blob/main/ENTREGA-AULA-04.md)
 
 [Orientações da aula](./Aula-04/README.md)
 
@@ -297,13 +303,16 @@ Relatório do backend e do front-end, com registros da implementação e publica
 
 Proposta: sincronizar os arquivos da disciplina no GitHub e enviar comprovação por formulário institucional. Os materiais estão disponíveis neste repositório; o envio do formulário não está comprovado na documentação local.
 
+- **Repositório:** [https://github.com/Ry4nBR/frameworks-front-end](https://github.com/Ry4nBR/frameworks-front-end)
+
 ### Atividade 02 — Sanrio Notes
 
 **Autoria:** Ryan Amorim. **Tecnologias:** React · Vite · Node.js · Express.
 
 Gerenciamento de notas por personagens, com operações CRUD e API REST.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/sanrio-notes) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://sanrio-notes.vercel.app/)
+- **Repositório:** [https://github.com/Ry4nBR/sanrio-notes](https://github.com/Ry4nBR/sanrio-notes)
+- **Deploy na Vercel:** [https://sanrio-notes.vercel.app/](https://sanrio-notes.vercel.app/)
 
 **Backend:** Node.js e Express, com persistência em arquivo JSON, no mesmo repositório do front-end.
 
@@ -342,7 +351,8 @@ Os links dos entregáveis não foram fornecidos na lista atual. Os documentos lo
 
 Calculadora de IMC com estimativa calórica e sugestões de alimentação.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/nutrivida-projeto-css) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://nutrivida-projeto-css.vercel.app/)
+- **Repositório:** [https://github.com/Ry4nBR/nutrivida-projeto-css](https://github.com/Ry4nBR/nutrivida-projeto-css)
+- **Deploy na Vercel:** [https://nutrivida-projeto-css.vercel.app/](https://nutrivida-projeto-css.vercel.app/)
 
 **Foco acadêmico:** CSS externo, Box Model em vinte elementos e aplicação de propriedades Flexbox. O README do projeto documenta o atendimento desses requisitos.
 
@@ -352,7 +362,8 @@ Calculadora de IMC com estimativa calórica e sugestões de alimentação.
 
 Composição de cartas por entrevista guiada, com edição e exportação em PDF.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://gerador-de-cartas-de-amor-projeto-t.vercel.app/)
+- **Repositório:** [https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind](https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind)
+- **Deploy na Vercel:** [https://gerador-de-cartas-de-amor-projeto-t.vercel.app/](https://gerador-de-cartas-de-amor-projeto-t.vercel.app/)
 
 **Foco acadêmico:** pelo menos trinta classes utilitárias Tailwind, interface responsiva e documentação com capturas e explicação das classes.
 
@@ -369,7 +380,8 @@ Composição de cartas por entrevista guiada, com edição e exportação em PDF
 
 Catálogo de doramas e produções BL com busca, filtros e controle de assistidos.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://bl-dorama-watchlist-projeto-react.vercel.app/)
+- **Repositório:** [https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react](https://github.com/Ry4nBR/bl-dorama-watchlist-projeto-react)
+- **Deploy na Vercel:** [https://bl-dorama-watchlist-projeto-react.vercel.app/](https://bl-dorama-watchlist-projeto-react.vercel.app/)
 
 **Conceitos documentados no projeto:** JSX, componentes funcionais, props, Virtual DOM, listas com `map()` e `key`, renderização condicional e estado. O README externo detalha as funcionalidades e a execução.
 
@@ -386,7 +398,8 @@ Catálogo de doramas e produções BL com busca, filtros e controle de assistido
 
 Estante pessoal para livros físicos e digitais, com acompanhamento de leitura.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/readverse) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://readverse-blue.vercel.app/)
+- **Repositório:** [https://github.com/Ry4nBR/readverse](https://github.com/Ry4nBR/readverse)
+- **Deploy na Vercel:** [https://readverse-blue.vercel.app/](https://readverse-blue.vercel.app/)
 
 **Foco da aula:** estado com `useState`, formulários controlados, efeitos com `useEffect`, consumo de APIs e rotas com React Router. O projeto documenta pesquisa de livros por ISBN, armazenamento no navegador e navegação entre suas telas.
 
