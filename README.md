@@ -81,6 +81,16 @@ Projetos de **Ryan Amorim**, apresentados da aula mais recente à mais antiga.
       <p><a href="https://github.com/Ry4nBR/gerador-de-cartas-de-amor-projeto-tailwind"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Gerador de Cartas de Amor no GitHub" /></a> <a href="https://gerador-de-cartas-de-amor-projeto-t.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Gerador de Cartas de Amor na Vercel" /></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://sanrio-notes.vercel.app/"><img src="./assets/portfolio/sanrio-notes.png" alt="Captura de tela da aplicação Sanrio Notes" width="480" /></a>
+      <h4>Sanrio Notes</h4>
+      <p><strong>Aula 05 · Atividade 02</strong><br />Autoria: Ryan Amorim</p>
+      <p>Gerenciamento de notas por personagens, com operações CRUD e API REST.</p>
+      <p><sub>React · Vite · Node.js · Express</sub></p>
+      <p><a href="https://github.com/Ry4nBR/sanrio-notes"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Sanrio Notes no GitHub" /></a> <a href="https://sanrio-notes.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Sanrio Notes na Vercel" /></a></p>
+    </td>
+  </tr>
 </table>
 
 ### Projetos colaborativos — Aula 03
