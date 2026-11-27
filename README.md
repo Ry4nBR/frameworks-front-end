@@ -110,7 +110,7 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
     <td width="50%" valign="top" align="center">
       <a href="https://meu-app-angular-omega.vercel.app/"><img src="./assets/portfolio/meu-app-angular.png" alt="Captura de tela da aplicação Projeto Angular" width="480" /></a>
       <h4>Projeto Angular</h4>
-      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Nicolle</p>
+      <p><strong>Aula 03 · Atividade 1.1</strong><br />Autoria: Nicolle</p>
       <p>Consulta de clima, previsão e qualidade do ar com integração ao OpenWeather.</p>
       <p><sub>Angular · Node.js · Express · SSR</sub></p>
       <p><a href="https://github.com/Atividades-SENAI/meu-app-angular"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Angular no GitHub" /></a> <a href="https://meu-app-angular-omega.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Angular na Vercel" /></a></p>
@@ -118,7 +118,7 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
     <td width="50%" valign="top" align="center">
       <a href="https://projeto-react-01-kohl.vercel.app/"><img src="./assets/portfolio/projeto-react.png" alt="Captura de tela da aplicação Projeto React" width="480" /></a>
       <h4>Projeto React</h4>
-      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Bianca</p>
+      <p><strong>Aula 03 · Atividade 1.1</strong><br />Autoria: Bianca</p>
       <p>Estética Academy: quiz educacional de Biomedicina Estética com resultados comentados.</p>
       <p><sub>React · JavaScript · Create React App</sub></p>
       <p><a href="https://github.com/biancaciriloads/projeto-react-01"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto React no GitHub" /></a> <a href="https://projeto-react-01-kohl.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto React na Vercel" /></a></p>
@@ -128,7 +128,7 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
     <td width="50%" valign="top" align="center">
       <a href="https://projeto-next-nu.vercel.app/"><img src="./assets/portfolio/projeto-next.png" alt="Captura de tela da aplicação Projeto Next.js" width="480" /></a>
       <h4>Projeto Next.js</h4>
-      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Felipe</p>
+      <p><strong>Aula 03 · Atividade 1.1</strong><br />Autoria: Felipe</p>
       <p>Landing page institucional com apresentação de serviços e alternância de tema.</p>
       <p><sub>Next.js · React · TypeScript · Tailwind CSS</sub></p>
       <p><a href="https://github.com/Felipe-Pinheiro-Lopes/projeto-next"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Next.js no GitHub" /></a> <a href="https://projeto-next-nu.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Next.js na Vercel" /></a></p>
@@ -136,7 +136,7 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
     <td width="50%" valign="top" align="center">
       <a href="https://projeto-vue-vert.vercel.app/"><img src="./assets/portfolio/projeto-vue.png" alt="Captura de tela da aplicação Projeto Vue" width="480" /></a>
       <h4>Projeto Vue</h4>
-      <p><strong>Aula 03 · Atividade 01</strong><br />Autoria: Henrique</p>
+      <p><strong>Aula 03 · Atividade 1.1</strong><br />Autoria: Henrique</p>
       <p>Aplicação inicial para explorar a estrutura e o ambiente de desenvolvimento Vue.</p>
       <p><sub>Vue 3 · Vite · TypeScript</sub></p>
       <p><a href="https://github.com/RickRazz0/projeto-vue"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório de Projeto Vue no GitHub" /></a> <a href="https://projeto-vue-vert.vercel.app/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Abrir Projeto Vue na Vercel" /></a></p>
@@ -182,7 +182,7 @@ Repositório do relatório técnico associado ao estudo de frameworks, também v
 
 ### Atividade 01 — Quiz de revisão
 
-Realizado na plataforma [Wayground](https://wayground.com/). O endereço leva à plataforma; o link específico do quiz não foi disponibilizado.
+Realizado na plataforma [Wayground](https://wayground.com/). O endereço leva à plataforma, não ao quiz específico.
 
 ### Atividade 02 — Meu Projeto React
 
@@ -203,7 +203,7 @@ Proposta: relatório em PDF com no mínimo cinco páginas sobre características
 <details>
 <summary><strong>Aula 03 — Projetos com Frameworks Front-end</strong></summary>
 
-### Atividade 01 — Projetos desenvolvidos pelos integrantes
+### Atividade 1.1 — Projetos desenvolvidos pelos integrantes
 
 A proposta local reúne quatro frameworks e a cópia/importação de um projeto existente, com versionamento e comparação técnica.
 
@@ -241,17 +241,15 @@ Aplicação inicial para explorar a estrutura e o ambiente de desenvolvimento Vu
 
 #### Ryan — ArchFlow PT-BR
 
-Participação com cópia/importação de projeto existente e documentação em português de uma ferramenta de diagramas de arquitetura. **Integrante:** Ryan Amorim. **Tecnologias documentadas:** Next.js, TypeScript, React Flow e Mermaid. O projeto original não é apresentado como criação integral do integrante. Deploy não informado.
+Participação com cópia/importação de projeto existente e documentação em português de uma ferramenta de diagramas de arquitetura. **Integrante:** Ryan Amorim. **Tecnologias documentadas:** Next.js, TypeScript, React Flow e Mermaid. O projeto original não é apresentado como criação integral do integrante.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/archflow-pt-br)
 
-#### Relatório comparativo de frameworks
+### Atividade 1.2 — Relatório comparativo de frameworks
 
 Comparação das aplicações e das tecnologias estudadas pelo grupo: **Nicolle, Bianca, Felipe, Henrique e Ryan**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-comparativo-frameworks)
-
-A documentação local inclui a comparação ao final da atividade prática, sem numeração própria. O repositório do relatório se identifica como **Aula 03 — Atividade 1**; mantém-se sua associação à Atividade 01.
 
 [Orientações da aula](./Aula-03/README.md)
 
@@ -309,11 +307,7 @@ Gerenciamento de notas por personagens, com operações CRUD e API REST.
 
 **Backend:** Node.js e Express, com persistência em arquivo JSON, no mesmo repositório do front-end.
 
-[![Render](https://img.shields.io/badge/Render-4646E3?style=flat-square&logo=render&logoColor=white)](https://sanrio-notes-api.onrender.com) [![Documentação](https://img.shields.io/badge/Documentacao-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/Ry4nBR/sanrio-notes/blob/main/ENTREGA.md)
-
-Para consultar a API, utilize o endpoint [`GET /api/notes`](https://sanrio-notes-api.onrender.com/api/notes). A raiz do serviço retorna HTTP 404; o endpoint de listagem respondeu HTTP 200 na verificação de 27/11/2026.
-
-O README do projeto confirma a pasta `postman/` e o relatório `ENTREGA.md`. A proposta da aula exige coleção com endpoints CRUD, parâmetros, códigos de status e capturas comprobatórias; a presença desses vínculos não representa uma auditoria integral da entrega.
+O README do projeto identifica a coleção na pasta `postman/`. A proposta da aula exige coleção com endpoints CRUD, parâmetros, códigos de status e capturas comprobatórias.
 
 [Orientações da aula](./Aula-05/README.md)
 
@@ -333,7 +327,7 @@ O README do projeto confirma a pasta `postman/` e o relatório `ENTREGA.md`. A p
 
 **Ferramentas e práticas estudadas:** Scrum, Kanban, Git e Markdown.
 
-Os links dos entregáveis e do board não foram disponibilizados. Os documentos locais descrevem a proposta, sem evidência suficiente para declarar sua conclusão.
+Os links dos entregáveis não foram fornecidos na lista atual. Os documentos locais apresentam o planejamento previsto para a atividade.
 
 [Orientações da aula](./Aula-06/README.md)
 
