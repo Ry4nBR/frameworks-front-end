@@ -146,6 +146,39 @@ Projetos publicados pelos integrantes da atividade coletiva, explorando **Angula
 
 ---
 
+<a id="atividades-e-entregaveis"></a>
+
+## 📋 Atividades e Entregáveis
+
+Expanda cada aula para consultar projetos, autoria e vínculos de entrega. Os links fornecidos identificam os trabalhos; propostas e comprovações pendentes são indicadas explicitamente. Os materiais e resumos permanecem acessíveis na [trilha evolutiva](#trilha-evolutiva-das-aulas).
+
+<details>
+<summary><strong>Aula 01 — Apresentação e Contextualização</strong></summary>
+
+### Atividade 01 — Projeto Roguelike React
+
+Projeto introdutório com React e versionamento no GitHub. **Autoria:** Ryan Amorim.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/projeto-roguelike-react)
+
+### Atividade 02 — Repositório da disciplina
+
+Organização dos materiais, resumos e atividades neste portfólio. **Autoria:** Ryan Amorim. **Ferramentas:** Markdown, Git e GitHub.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/frameworks-front-end)
+
+### Atividade 03 — Relatório sobre framework front-end
+
+Repositório do relatório técnico associado ao estudo de frameworks, também vinculado à Aula 02.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ry4nBR/relatorio-framework-front-end)
+
+[Orientações da aula](./Aula-01/README.md) · [Registro local de atividades](./Aula-01/atividades/atividades.md)
+
+</details>
+
+---
+
 <a id="objetivos-de-aprendizagem"></a>
 
 ## 🎯 Objetivos de Aprendizagem
